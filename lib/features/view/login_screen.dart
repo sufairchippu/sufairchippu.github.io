@@ -457,31 +457,46 @@ class _HeroSectionState extends State<HeroSection>
               Text(widget.title, style: Theme.of(context).textTheme.bodyLarge),
               SizedBox(height: 20),
               Wrap(
-            alignment: WrapAlignment.center,        // horizontally center children
-  runAlignment: WrapAlignment.center,      // vertically center rows
-  crossAxisAlignment: WrapCrossAlignment.center,
-  spacing: 12,
-  runSpacing: 12,
+                alignment: WrapAlignment.center, // horizontally center children
+                runAlignment: WrapAlignment.center, // vertically center rows
+                crossAxisAlignment: WrapCrossAlignment.center,
+                spacing: 12,
+                runSpacing: 12,
                 children: [
                   Chip(
-                    avatar: Icon(Icons.location_on, color:Color(0xFF0B1220).withValues(alpha: .6)),
+                    avatar: Icon(
+                      Icons.location_on,
+                      color: Color(0xFF0B1220).withValues(alpha: .6),
+                    ),
                     label: Text(
                       widget.location,
-                      style: TextStyle(color: Color(0xFF0B1220).withValues(alpha: .6)),
+                      style: TextStyle(
+                        color: Color(0xFF0B1220).withValues(alpha: .6),
+                      ),
                     ),
                   ),
                   Chip(
-                    avatar: Icon(Icons.email, color: Color(0xFF0B1220).withValues(alpha: .6)),
+                    avatar: Icon(
+                      Icons.email,
+                      color: Color(0xFF0B1220).withValues(alpha: .6),
+                    ),
                     label: Text(
                       widget.email,
-                      style: TextStyle(color: Color(0xFF0B1220).withValues(alpha: .6)),
+                      style: TextStyle(
+                        color: Color(0xFF0B1220).withValues(alpha: .6),
+                      ),
                     ),
                   ),
                   Chip(
-                    avatar: Icon(Icons.phone, color:Color(0xFF0B1220).withValues(alpha: .6)),
+                    avatar: Icon(
+                      Icons.phone,
+                      color: Color(0xFF0B1220).withValues(alpha: .6),
+                    ),
                     label: Text(
                       widget.phone,
-                      style: TextStyle(color: Color(0xFF0B1220).withValues(alpha: .6)),
+                      style: TextStyle(
+                        color: Color(0xFF0B1220).withValues(alpha: .6),
+                      ),
                     ),
                   ),
                 ],
@@ -600,12 +615,12 @@ class _RightShowcaseState extends State<RightShowcase>
             decoration: BoxDecoration(
               gradient: LinearGradient(
                 colors: [
-                  Colors.indigo.shade700.withValues(alpha:  0.16),
+                  Colors.indigo.shade700.withValues(alpha: 0.16),
                   Colors.transparent,
                 ],
               ),
               borderRadius: BorderRadius.circular(18),
-              border: Border.all(color: Colors.white.withValues(alpha:  0.04)),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.04)),
             ),
             child: Column(
               children: [
@@ -615,16 +630,16 @@ class _RightShowcaseState extends State<RightShowcase>
                   decoration: BoxDecoration(
                     color: Colors.black,
                     borderRadius: BorderRadius.circular(12),
-                    image: DecorationImage(
-                      image: NetworkImage(
-                        'https://via.placeholder.com/420x800.png?text=App+Preview',
-                      ),
-                      fit: BoxFit.cover,
-                      colorFilter: ColorFilter.mode(
-                        Colors.black.withValues(alpha:  0.18),
-                        BlendMode.dstATop,
-                      ),
-                    ),
+                    // image: DecorationImage(
+                    //   image: NetworkImage(
+                    //     'https://via.placeholder.com/420x800.png?text=App+Preview',
+                    //   ),
+                    //   fit: BoxFit.cover,
+                    //   colorFilter: ColorFilter.mode(
+                    //     Colors.black.withValues(alpha: 0.18),
+                    //     BlendMode.dstATop,
+                    //   ),
+                    // ),
                   ),
                 ),
                 SizedBox(height: 14),
@@ -814,8 +829,8 @@ class _TimelineCardState extends State<TimelineCard>
                           ),
                           Chip(
                             label: Text('Firebase'),
-                            backgroundColor: Colors.indigo.shade700.withValues(alpha: 
-                              0.9,
+                            backgroundColor: Colors.indigo.shade700.withValues(
+                              alpha: 0.9,
                             ),
                           ),
                         ],
@@ -901,14 +916,14 @@ class _AnimatedSkillCardState extends State<AnimatedSkillCard>
           padding: EdgeInsets.symmetric(horizontal: 14, vertical: 18),
           decoration: BoxDecoration(
             color: hovering
-                ? Colors.indigo.shade700.withValues(alpha:  0.22)
+                ? Colors.indigo.shade700.withValues(alpha: 0.22)
                 : Color(0xFF071327),
             borderRadius: BorderRadius.circular(12),
             border: Border.all(color: Colors.white10),
             boxShadow: hovering
                 ? [
                     BoxShadow(
-                      color: Colors.indigo.withValues(alpha:  0.06),
+                      color: Colors.indigo.withValues(alpha: 0.06),
                       blurRadius: 18,
                       offset: Offset(0, 12),
                     ),
@@ -1010,7 +1025,7 @@ class _ProjectCardState extends State<ProjectCard> {
           boxShadow: hover
               ? [
                   BoxShadow(
-                    color: Colors.indigoAccent.withValues(alpha:  0.06),
+                    color: Colors.indigoAccent.withValues(alpha: 0.06),
                     blurRadius: 18,
                     offset: Offset(0, 12),
                   ),
@@ -1020,15 +1035,15 @@ class _ProjectCardState extends State<ProjectCard> {
         child: Stack(
           children: [
             // Placeholder image
-            Positioned.fill(
-              child: Opacity(
-                opacity: 0.06,
-                child: Image.network(
-                  'https://via.placeholder.com/640x360.png?text=Project',
-                  fit: BoxFit.cover,
-                ),
-              ),
-            ),
+            // Positioned.fill(
+            //   child: Opacity(
+            //     opacity: 0.06,
+            //     child: Image.network(
+            //       '',//
+            //       fit: BoxFit.cover,
+            //     ),
+            //   ),
+            // ),
             Padding(
               padding: const EdgeInsets.all(14.0),
               child: Column(
@@ -1139,9 +1154,17 @@ class _ContactSectionState extends State<ContactSection> {
                     SizedBox(height: 6),
                     Text(widget.phone, style: TextStyle(color: Colors.white70)),
                     SizedBox(height: 12),
-                    ElevatedButton(onPressed: () {}, child: Text('LinkedIn')),
+                    Row(
+                      children: [
+                        ElevatedButton(
+                          onPressed: () {},
+                          child: Text('LinkedIn'),
+                        ),
+                        SizedBox(width: 12),
 
-                    OutlinedButton(onPressed: () {}, child: Text('GitHub')),
+                        OutlinedButton(onPressed: () {}, child: Text('GitHub')),
+                      ],
+                    ),
                   ],
                 ),
               ),
